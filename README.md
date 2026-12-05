@@ -31,7 +31,7 @@ The first target is a small, controlled tabletop task. Answers should never pret
 
 ## Android and wearable setup
 
-The target is a Samsung Galaxy S25 FE paired with Ray-Ban Meta Gen 2. The planned integration uses Meta's [Wearables Device Access Toolkit for Android](https://github.com/meta/meta-wearables-dat-android), beginning with its CameraAccess sample and MockDeviceKit. Meta's [developer documentation](https://wearables.developer.meta.com/docs/develop/dat/) describes project registration, permissions and device setup. SDK support and configuration should be verified on the actual phone and glasses.
+The target is a Samsung Galaxy S25 FE paired with Ray-Ban Meta Gen 2. The planned integration uses Meta's [Wearables Device Access Toolkit for Android](https://github.com/meta/meta-wearables-dat-android), beginning with its CameraAccess sample and MockDeviceKit. See our [camera connection check](docs/android-camera-check.md). Meta's [developer documentation](https://wearables.developer.meta.com/docs/develop/dat/) describes project registration, permissions and device setup. SDK support and configuration should be verified on the actual phone and glasses.
 
 Do not commit Meta client tokens, API keys, recordings, or personal data. Local data belongs in the ignored `data/` directory. Any future cloud processing must be clearly disclosed and user initiated.
 
