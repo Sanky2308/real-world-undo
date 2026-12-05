@@ -1,0 +1,16 @@
+data/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+local.properties
+*.jks
+*.keystore
+.gradle/
+build/
+.idea/
+*.mp4
+*.mov
+*.m4a
